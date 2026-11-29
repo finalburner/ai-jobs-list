@@ -1,10 +1,10 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-290-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--11--28-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-290-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--11--29-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Nov 28, 2026 20:00 UTC<!--stamp-->. 290 roles listed, newest first in each table.
+Last updated: <!--stamp-->Nov 29, 2026 01:00 UTC<!--stamp-->. 290 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
@@ -80,8 +80,6 @@ Last updated: <!--stamp-->Nov 28, 2026 20:00 UTC<!--stamp-->. 290 roles listed, 
 | Ubisoft | R&D Assistant - Neural Compositing for Real-Time Graphics - INTERNSHIP (F/M/NB) | Bordeaux, Nouvelle-Aquitaine, France | Builds AI ●●●● |  | Nov 16 | [Apply](https://jobsbylevel.com/jobs/r-d-assistant-neural-compositing-for-real-time-graphics-internship-f-m-nb-at-ubisoft-e41c06?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Ubisoft | R&D Assistant - Neural Appearance for Real-Time Graphics - INTERNSHIP (F/M/NB) | Bordeaux, Nouvelle-Aquitaine, France | Builds AI ●●●● |  | Nov 16 | [Apply](https://jobsbylevel.com/jobs/r-d-assistant-neural-appearance-for-real-time-graphics-internship-f-m-nb-at-ubisoft-2aeec4?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | System Dev Engineer Internship 2027 | GB, Cambridge | Builds AI ●●●● |  | Nov 14 | [Apply](https://jobsbylevel.com/jobs/system-dev-engineer-internship-2027-at-amazon-ade38f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Strava | Software Engineering Intern, AI/ML Data Products | Strava SF (Remote) | Builds AI ●●●● | $40/hr | Nov 13 | [Apply](https://jobsbylevel.com/jobs/software-engineering-intern-ai-ml-data-products-at-strava-95c6c8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Strava | Software Engineering Intern, Server, Security | Strava SF (Remote) | Works on AI ●●●○ | $40/hr | Nov 13 | [Apply](https://jobsbylevel.com/jobs/software-engineering-intern-server-security-at-strava-c59be7?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Horizon3 AI | Research Intern, Adversarial Intelligence | Chicago, Illinois (Remote) | Builds AI ●●●● | $40-$50/hr | Nov 13 | [Apply](https://jobsbylevel.com/jobs/research-intern-adversarial-intelligence-at-horizon3-ai-4faaf8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Salesforce | Solution Engineer Intern France - February 2027 | France - Paris | Works on AI ●●●○ |  | Nov 13 | [Apply](https://jobsbylevel.com/jobs/solution-engineer-intern-france-february-2027-at-salesforce-e2b9ef?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Valeo | Software Engineer Intern (Year-Round) | Troy, MI | Works on AI ●●●○ |  | Nov 13 | [Apply](https://jobsbylevel.com/jobs/software-engineer-intern-year-round-at-valeo-f60678?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -97,6 +95,8 @@ Last updated: <!--stamp-->Nov 28, 2026 20:00 UTC<!--stamp-->. 290 roles listed, 
 | AstraZeneca | Summer 2027 Innovation and AI Transformation Intern | US - Boston - MA | Works on AI ●●●○ | $42-$48/hr | Nov 12 | [Apply](https://jobsbylevel.com/jobs/summer-2027-innovation-and-ai-transformation-intern-at-astrazeneca-9e0525?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | NVIDIA | Math Device Extension Libraries Intern - 2027 | Switzerland, Zurich | Builds AI ●●●● |  | Nov 12 | [Apply](https://jobsbylevel.com/jobs/math-device-extension-libraries-intern-2027-at-nvidia-7b73c2?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Zoox | Data Scientist Intern \[Summer 2027\] | Foster City, CA | Builds AI ●●●● |  | Nov 12 | [Apply](https://jobsbylevel.com/jobs/data-scientist-intern-summer-2027-at-zoox-bac8c1?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Nuro | Systems Engineering, New Grad 2027 | Mountain View, California (HQ) | Works on AI ●●●○ | $153k-$176k | Nov 12 | [Apply](https://jobsbylevel.com/jobs/systems-engineering-new-grad-2027-at-nuro-21c7b7?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| HP | Data Science Intern | Sant Cugat del Valles, Barcelona, Spain | Works on AI ●●●○ |  | Nov 12 | [Apply](https://jobsbylevel.com/jobs/data-science-intern-at-hp-70e4ac?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="new-grad"></a>
 
