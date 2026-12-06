@@ -1,17 +1,17 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-291-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--06-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-290-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--06-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 6, 2026 17:00 UTC<!--stamp-->. 291 roles listed, newest first in each table.
+Last updated: <!--stamp-->Dec 6, 2026 23:00 UTC<!--stamp-->. 290 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
 ## Contents
 
 - [Internships](#internships) (70)
-- [New grad and entry level](#new-grad) (27)
+- [New grad and entry level](#new-grad) (26)
 - [AI/ML engineer](#ai-ml-engineer) (60)
 - [Research](#research) (34)
 - [Data](#data) (40)
@@ -130,7 +130,6 @@ Last updated: <!--stamp-->Dec 6, 2026 17:00 UTC<!--stamp-->. 291 roles listed, n
 | Orange | Data scientist junior - Analyse et visualisation des mobilités H/F | BELFORT,FRANCE | Works on AI ●●●○ |  | Nov 10 | [Apply](https://jobsbylevel.com/jobs/data-scientist-junior-analyse-et-visualisation-des-mobilites-h-f-at-orange-f38e57?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | ING | Trainee im Junior Expert Programme - Backoffice Systems & Process Design (w/m/d) | Berlin | Works on AI ●●●○ |  | Nov 9 | [Apply](https://jobsbylevel.com/jobs/trainee-im-junior-expert-programme-backoffice-systems-process-design-w-m-d-at-ing-ec0908?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Salesforce | Graduate Builder | Australia - Sydney | Works on AI ●●●○ |  | Nov 9 | [Apply](https://jobsbylevel.com/jobs/graduate-builder-at-salesforce-6ce5d7?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Hewlett Packard Enterprise | Networking MBA Product Manager Graduate | Roseville, California (Remote) | Works on AI ●●●○ |  | Nov 6 | [Apply](https://jobsbylevel.com/jobs/networking-mba-product-manager-graduate-at-hewlett-packard-enterprise-5e17b6?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="ai-ml-engineer"></a>
 
