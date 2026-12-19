@@ -1,10 +1,10 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-288-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--19-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-291-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--19-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 19, 2026 02:00 UTC<!--stamp-->. 288 roles listed, newest first in each table.
+Last updated: <!--stamp-->Dec 19, 2026 07:00 UTC<!--stamp-->. 291 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
@@ -290,6 +290,7 @@ Last updated: <!--stamp-->Dec 19, 2026 02:00 UTC<!--stamp-->. 288 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Amazon | Forward Deployed Engineer, AWS Forward Deployed Engineering, National Government | US, VA, Arlington | Builds AI ●●●● | $144k-$194k | Dec 19 | [Apply](https://jobsbylevel.com/jobs/forward-deployed-engineer-aws-forward-deployed-engineering-national-government-at-amazon-036fa4?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Databricks | Sr. Forward Deployed Engineer | Toronto, Canada | Works on AI ●●●○ | CA$145k-CA$218k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/sr-forward-deployed-engineer-at-databricks-8ebe2e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Turing | Forward Deployed Engineer | Mumbai, Maharashtra, India | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/forward-deployed-engineer-at-turing-5fda20?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Mistral AI | Applied AI, Senior/Staff Forward Deployed Machine Learning Engineer - Toronto | Toronto | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/applied-ai-senior-staff-forward-deployed-machine-learning-engineer-toronto-at-mistral-ai-0aa601?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -319,7 +320,6 @@ Last updated: <!--stamp-->Dec 19, 2026 02:00 UTC<!--stamp-->. 288 roles listed, 
 | Clifford Chance | Legal Technology Advisor - Forward Deployed | London, England, United Kingdom | Works on AI ●●●○ |  | Dec 16 | [Apply](https://jobsbylevel.com/jobs/legal-technology-advisor-forward-deployed-at-clifford-chance-2464dc?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Cresta | Strategic Team Lead, Forward-Deployed Product Management | US (Remote) | Works on AI ●●●○ | $270k-$300k | Dec 16 | [Apply](https://jobsbylevel.com/jobs/strategic-team-lead-forward-deployed-product-management-at-cresta-d1f74e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | G42 | Principal Forward Deployed Engineer (Inception) | Abu Dhabi, Abu Dhabi, United Arab Emira… | Builds AI ●●●● |  | Dec 16 | [Apply](https://jobsbylevel.com/jobs/principal-forward-deployed-engineer-inception-at-g42-798a91?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Staffbase | Senior Forward Deployed Engineer - Global Markets | United Kingdom (Remote) | Works on AI ●●●○ |  | Dec 16 | [Apply](https://jobsbylevel.com/jobs/senior-forward-deployed-engineer-global-markets-at-staffbase-e2a87f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="remote"></a>
 
@@ -327,6 +327,9 @@ Last updated: <!--stamp-->Dec 19, 2026 02:00 UTC<!--stamp-->. 288 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Harvey | Technical CX, Japan | Tokyo (Remote) | Works on AI ●●●○ |  | Dec 19 | [Apply](https://jobsbylevel.com/jobs/technical-cx-japan-at-harvey-df6c02?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Cohere | Senior Account Executive, US Federal Defense and Intelligence | Washington, DC (Remote) | Works on AI ●●●○ | $230k-$430k | Dec 19 | [Apply](https://jobsbylevel.com/jobs/senior-account-executive-us-federal-defense-and-intelligence-at-cohere-f8fc6f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| LaunchDarkly | Partner SE | Remote - US Central | Works on AI ●●●○ |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/partner-se-at-launchdarkly-11b54b?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Headway | Staff Software Engineer, AI Platform | Remote | Builds AI ●●●● | $265k-$315k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/staff-software-engineer-ai-platform-at-headway-195f89?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Snowflake | Senior Manager, Product Management- Openflow | US-WA-Bellevue (Remote) | Works on AI ●●●○ | $264k-$330k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-manager-product-management-openflow-at-snowflake-31e007?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Cohere | Engineering Manager, Agentic Platform | Toronto (Remote) | Works on AI ●●●○ | CA$300k-CA$375k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/engineering-manager-agentic-platform-at-cohere-31e062?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -336,6 +339,7 @@ Last updated: <!--stamp-->Dec 19, 2026 02:00 UTC<!--stamp-->. 288 roles listed, 
 | OpenAI | Applied AI Delivery Lead (Spanish-Speaking) - NYC | New York City (Remote) | Works on AI ●●●○ | $234k-$335k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/applied-ai-delivery-lead-spanish-speaking-nyc-at-openai-9c928b?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Provectus | Senior AI/ML Engineer (GenAI, AWS) | Medellín, Antioquia (Remote) | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-ai-ml-engineer-genai-aws-at-provectus-7ab0ad?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Thumbtack | Senior Software Engineer, Design Systems | Remote, Ontario | Works on AI ●●●○ | $180k-$233k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-design-systems-at-thumbtack-931dfd?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Inngest | Solutions Architect | US/San Francisco (Remote) | Works on AI ●●●○ | $160k-$190k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/solutions-architect-at-inngest-14364d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Provectus | Senior Technical Product Owner \| GenAI Delivery | Colombia (Remote) | Works on AI ●●●○ |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-technical-product-owner-genai-delivery-at-provectus-eba9a3?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Trustly | Senior ML Ops Engineer | San Francisco (Remote) | Builds AI ●●●● | $148k-$222k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-ml-ops-engineer-at-trustly-d92f47?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Senior Software Engineer - XTM One at Filigran | Remote, France | Works on AI ●●●○ |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-xtm-one-at-filigran-at-jobicy-b23f24?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -363,10 +367,6 @@ Last updated: <!--stamp-->Dec 19, 2026 02:00 UTC<!--stamp-->. 288 roles listed, 
 | Xero | Lead Engineer - Xeroforce | NZ: Wellington: Xero One (19-23 Taranak… (Remote) | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/lead-engineer-xeroforce-at-xero-098a7d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Security Engineer, AWS Cloud Response | AU, VIC, Melbourne (Remote) | Works on AI ●●●○ |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/security-engineer-aws-cloud-response-at-amazon-f519f3?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Harvey | Head of Corporate Development | San Francisco (Remote) | Works on AI ●●●○ | $250k-$350k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/head-of-corporate-development-at-harvey-cd52e2?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| WorkWhile | Senior Machine Learning Engineer | Toronto (Remote) | Builds AI ●●●● | CA$200k-CA$225k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-machine-learning-engineer-at-workwhile-99ab93?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| WorkWhile | Senior Data Scientist | Toronto (Remote) | Builds AI ●●●● | CA$145k-CA$160k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-data-scientist-at-workwhile-c0db0a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Insitro | Senior Forward Deployed Engineer, Internal AI Systems | South San Francisco, CA (Remote) | Works on AI ●●●○ | $191k-$204k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-forward-deployed-engineer-internal-ai-systems-at-insitro-8e45fe?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Harvey | Legal Engineering Manager, Toronto | Toronto (Remote) | Works on AI ●●●○ | CA$244k-CA$336k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/legal-engineering-manager-toronto-at-harvey-3f0dba?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="get-alerts"></a>
 
