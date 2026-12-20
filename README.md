@@ -1,19 +1,19 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-290-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--19-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-290-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--20-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 19, 2026 22:00 UTC<!--stamp-->. 290 roles listed, newest first in each table.
+Last updated: <!--stamp-->Dec 20, 2026 06:00 UTC<!--stamp-->. 290 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
 ## Contents
 
 - [Internships](#internships) (70)
-- [New grad and entry level](#new-grad) (21)
+- [New grad and entry level](#new-grad) (22)
 - [AI/ML engineer](#ai-ml-engineer) (60)
-- [Research](#research) (37)
+- [Research](#research) (36)
 - [Data](#data) (40)
 - [Forward deployed](#forward-deployed) (30)
 - [Remote](#remote) (40)
@@ -104,6 +104,7 @@ Last updated: <!--stamp-->Dec 19, 2026 22:00 UTC<!--stamp-->. 290 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Amazon | Research Scientist I | US, WA, Seattle | Builds AI ●●●● | $126k-$170k | Dec 20 | [Apply](https://jobsbylevel.com/jobs/research-scientist-i-at-amazon-e90315?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Data Engineer I, Advertising Demand Enablement & Product Ops (DEPO) | US, NY, New York | Works on AI ●●●○ | $111k-$185k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/data-engineer-i-advertising-demand-enablement-product-ops-depo-at-amazon-731ecd?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | CoreWeave | Associate AI Operations Engineer | Sunnyvale, CA | Works on AI ●●●○ | $83k-$110k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/associate-ai-operations-engineer-at-coreweave-57222a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA, US | Builds AI ●●●● | $153k | Dec 15 | [Apply](https://jobsbylevel.com/jobs/2027-machine-learning-engineer-early-career-at-roblox-dcfe25?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -235,7 +236,6 @@ Last updated: <!--stamp-->Dec 19, 2026 22:00 UTC<!--stamp-->. 290 roles listed, 
 | Waymo | Senior Research Scientist, Foundation Models Recipes | Mountain View, CA, US; San Francisco, C… (Remote) | Builds AI ●●●● | $213k-$263k | Nov 30 | [Apply](https://jobsbylevel.com/jobs/senior-research-scientist-foundation-models-recipes-at-waymo-620691?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Graphcore | Staff AI Research Scientist | Bristol, UK; Cambridge, UK; London, UK | Builds AI ●●●● |  | Nov 27 | [Apply](https://jobsbylevel.com/jobs/staff-ai-research-scientist-at-graphcore-e75796?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | IFM | Research Scientist - Recursive Self-Improvement | Sunnyvale, CA | Builds AI ●●●● | $150k-$450k | Nov 24 | [Apply](https://jobsbylevel.com/jobs/research-scientist-recursive-self-improvement-at-ifm-0f6f5d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Reactor | Research Scientist, Real-Time Interactivity / Inference | San Francisco | Builds AI ●●●● |  | Nov 24 | [Apply](https://jobsbylevel.com/jobs/research-scientist-real-time-interactivity-inference-at-reactor-f5cddc?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="data"></a>
 
