@@ -1,10 +1,10 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-274-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--25-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-273-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--26-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, newest first in each table.
+Last updated: <!--stamp-->Dec 26, 2026 03:00 UTC<!--stamp-->. 273 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
@@ -16,7 +16,7 @@ Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, 
 - [Research](#research) (34)
 - [Data](#data) (40)
 - [Forward deployed](#forward-deployed) (30)
-- [Remote](#remote) (29)
+- [Remote](#remote) (27)
 - [Get alerts](#get-alerts)
 - [Contribute](#contribute)
 - [About the data and license](#about-the-data-and-license)
@@ -126,10 +126,10 @@ Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | Senior AI Engineer at Paddle | Remote, Ireland, Portugal, UK | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/senior-ai-engineer-at-paddle-at-jobicy-f858b5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | AI Applied Engineer at Harness | Remote, USA | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/ai-applied-engineer-at-harness-at-jobicy-3881f4?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | AI Engineer at ShopFully | Remote, Italy, Spain | Works on AI ●●●○ | €60k-€80k | Dec 25 | [Apply](https://jobsbylevel.com/jobs/ai-engineer-at-shopfully-at-jobicy-5bb529?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | MLOps Field Engineer at Canonical | Remote, APAC, EMEA, LATAM, Canada, USA | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/mlops-field-engineer-at-canonical-at-jobicy-6d3346?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | AI Ops Engineer at MKS2 Technologies | Remote, USA | Builds AI ●●●● |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/ai-ops-engineer-at-mks2-technologies-at-jobicy-fe93cb?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models) | US, NY, New York | Builds AI ●●●● | $185k-$250k | Dec 24 | [Apply](https://jobsbylevel.com/jobs/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models-at-amazon-c59443?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | IN, TS, Hyderabad | Builds AI ●●●● |  | Dec 24 | [Apply](https://jobsbylevel.com/jobs/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-at-amazon-260c9d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Airwallex | Software Engineer, AI Tooling | AU - Sydney | Works on AI ●●●○ | $150k-$170k | Dec 24 | [Apply](https://jobsbylevel.com/jobs/software-engineer-ai-tooling-at-airwallex-6b75d5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -234,6 +234,7 @@ Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | Staff Data Scientist at Paddle | Remote, Ireland, Portugal, UK | Builds AI ●●●● |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/staff-data-scientist-at-paddle-at-jobicy-b2d314?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Senior Data Engineer at Socure | Remote, USA | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/senior-data-engineer-at-socure-at-jobicy-2a3168?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Senior Data Engineer, Leo Telemetry Platform | US, WA, Redmond | Works on AI ●●●○ | $155k-$209k | Dec 24 | [Apply](https://jobsbylevel.com/jobs/senior-data-engineer-leo-telemetry-platform-at-amazon-c1366c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Ubisoft | Senior Data Scientist | Newcastle upon Tyne, England, United Ki… | Builds AI ●●●● |  | Dec 24 | [Apply](https://jobsbylevel.com/jobs/senior-data-scientist-at-ubisoft-ab7853?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -260,7 +261,6 @@ Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, 
 | Octopus Energy | Full Stack Data Scientist | Milan (IT) | Works on AI ●●●○ |  | Dec 21 | [Apply](https://jobsbylevel.com/jobs/full-stack-data-scientist-at-octopus-energy-a8ffa7?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | UCB | (Senior) Data Scientist | Braine L'alleud, Walloon Brabant, Belgi… | Builds AI ●●●● |  | Dec 20 | [Apply](https://jobsbylevel.com/jobs/senior-data-scientist-at-ucb-7d1290?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Staff Data Scientist, SEO & AEO at Headway.co | Remote, USA | Works on AI ●●●○ |  | Dec 20 | [Apply](https://jobsbylevel.com/jobs/staff-data-scientist-seo-aeo-at-headway-co-at-jobicy-fe2822?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Data Scientist, Corporate at YipitData | Remote, USA | Works on AI ●●●○ | $170k | Dec 19 | [Apply](https://jobsbylevel.com/jobs/data-scientist-corporate-at-yipitdata-at-jobicy-4eef53?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | GovTech Singapore | Senior/ Data Scientist, Skills & Workforce Development Agency (SWDA) | Singapore | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-data-scientist-skills-workforce-development-agency-swda-at-govtech-singapore-654ad3?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | ASOS | Senior Data Scientist | London, England, United Kingdom | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/senior-data-scientist-at-asos-dad5f2?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Cloudflare | Data Scientist, Web Security | Hybrid | Builds AI ●●●● | $170k-$234k | Dec 18 | [Apply](https://jobsbylevel.com/jobs/data-scientist-web-security-at-cloudflare-1c07e4?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -318,9 +318,9 @@ Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jobicy | AI Applied Engineer at Harness | Remote, USA | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/ai-applied-engineer-at-harness-at-jobicy-3881f4?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Staff Security Engineer at OpenSea | Remote, Europe, USA | Works on AI ●●●○ | $240k-$295k | Dec 25 | [Apply](https://jobsbylevel.com/jobs/staff-security-engineer-at-opensea-at-jobicy-71cabc?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | AI Engineer at ShopFully | Remote, Italy, Spain | Works on AI ●●●○ | €60k-€80k | Dec 25 | [Apply](https://jobsbylevel.com/jobs/ai-engineer-at-shopfully-at-jobicy-5bb529?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Staff Product Designer, AI Automations and Events at GitLab | Remote, Israel, Poland, UK | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/staff-product-designer-ai-automations-and-events-at-gitlab-at-jobicy-db34bb?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Senior AI Engineer at Paddle | Remote, Ireland, Portugal, UK | Works on AI ●●●○ |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/senior-ai-engineer-at-paddle-at-jobicy-f858b5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Staff Data Scientist at Paddle | Remote, Ireland, Portugal, UK | Builds AI ●●●● |  | Dec 25 | [Apply](https://jobsbylevel.com/jobs/staff-data-scientist-at-paddle-at-jobicy-b2d314?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Prior Labs | Strategic Partner Manager | Berlin (Remote) | Works on AI ●●●○ |  | Dec 24 | [Apply](https://jobsbylevel.com/jobs/strategic-partner-manager-at-prior-labs-a22a72?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Cohere | Senior Software Engineer, North Foundation | Berlin (Remote) | Builds AI ●●●● |  | Dec 24 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-north-foundation-at-cohere-919e90?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Fireworks AI | Compute Planning & Due Diligence Lead | San Mateo (Remote) | Works on AI ●●●○ | $275k-$300k | Dec 24 | [Apply](https://jobsbylevel.com/jobs/compute-planning-due-diligence-lead-at-fireworks-ai-26feaa?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -345,8 +345,6 @@ Last updated: <!--stamp-->Dec 25, 2026 22:00 UTC<!--stamp-->. 274 roles listed, 
 | Writer | Transformation lead manager | San Francisco, CA (Remote) | Works on AI ●●●○ | $200k-$315k | Dec 23 | [Apply](https://jobsbylevel.com/jobs/transformation-lead-manager-at-writer-1ab727?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Writer | Strategic account executive (West) | San Francisco, CA (Remote) | Works on AI ●●●○ | $170k-$350k | Dec 23 | [Apply](https://jobsbylevel.com/jobs/strategic-account-executive-west-at-writer-5d110a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Writer | Senior solutions architect (West) | San Francisco, CA (Remote) | Works on AI ●●●○ | $155k-$253k | Dec 23 | [Apply](https://jobsbylevel.com/jobs/senior-solutions-architect-west-at-writer-d20702?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Salesforce | Industry Advisor | Japan - Tokyo (Remote) | Works on AI ●●●○ |  | Dec 23 | [Apply](https://jobsbylevel.com/jobs/industry-advisor-at-salesforce-3e87c3?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Capital One | Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen… | Richmond, VA (Remote) | Works on AI ●●●○ |  | Dec 23 | [Apply](https://jobsbylevel.com/jobs/cloud-engineer-4-managing-individual-contributor-core-technologies-aws-python-gen-ai-tooling-at-capital-one-86a413?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="get-alerts"></a>
 
