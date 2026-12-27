@@ -1,10 +1,10 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-255-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--27-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-257-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--27-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 27, 2026 19:00 UTC<!--stamp-->. 255 roles listed, newest first in each table.
+Last updated: <!--stamp-->Dec 27, 2026 23:00 UTC<!--stamp-->. 257 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
@@ -16,7 +16,7 @@ Last updated: <!--stamp-->Dec 27, 2026 19:00 UTC<!--stamp-->. 255 roles listed, 
 - [Research](#research) (34)
 - [Data](#data) (40)
 - [Forward deployed](#forward-deployed) (30)
-- [Remote](#remote) (7)
+- [Remote](#remote) (8)
 - [Get alerts](#get-alerts)
 - [Contribute](#contribute)
 - [About the data and license](#about-the-data-and-license)
@@ -138,7 +138,6 @@ Last updated: <!--stamp-->Dec 27, 2026 19:00 UTC<!--stamp-->. 255 roles listed, 
 | Foodics | AI Evaluation Engineer | Cairo, Cairo Governorate, Egypt (Remote) | Works on AI ●●●○ |  | Dec 24 | [Apply](https://jobsbylevel.com/jobs/ai-evaluation-engineer-at-foodics-001b9c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Capital One | Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen… | Richmond, VA (Remote) | Works on AI ●●●○ |  | Dec 23 | [Apply](https://jobsbylevel.com/jobs/cloud-engineer-4-managing-individual-contributor-core-technologies-aws-python-gen-ai-tooling-at-capital-one-86a413?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Experian | Gen AI Software Engineer Senior | Heredia, Heredia, Costa Rica (Remote) | Builds AI ●●●● |  | Dec 23 | [Apply](https://jobsbylevel.com/jobs/gen-ai-software-engineer-senior-at-experian-db2eaa?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Robinhood | Senior Software Engineer, Agentic Apps | Menlo Park, CA; New York, NY | Builds AI ●●●● | $196k-$230k | Dec 23 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-agentic-apps-at-robinhood-e4e17f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Iambic Therapeutics | Machine Learning Scientist II / Sr. Machine Learning Scientist - Clinical Prediction | Remote - US | Builds AI ●●●● | $168k-$235k | Dec 23 | [Apply](https://jobsbylevel.com/jobs/machine-learning-scientist-ii-sr-machine-learning-scientist-clinical-prediction-at-iambic-therapeutics-d88cab?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Kainos | Lead AI Engineer - Workday Products | Belfast, United Kingdom | Builds AI ●●●● |  | Dec 23 | [Apply](https://jobsbylevel.com/jobs/lead-ai-engineer-workday-products-at-kainos-7f57c5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Beacon AI | Staff Applied AI Engineer, Agentic Systems | San Carlos - Hybrid (Remote) | Builds AI ●●●● | $215k-$235k | Dec 23 | [Apply](https://jobsbylevel.com/jobs/staff-applied-ai-engineer-agentic-systems-at-beacon-ai-d71f1a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -186,6 +185,7 @@ Last updated: <!--stamp-->Dec 27, 2026 19:00 UTC<!--stamp-->. 255 roles listed, 
 | Axelera AI | Field Application Engineer AI-Infrastructure (EMEA) | Hybrid/Remote - Europe (incl. UK) | Builds AI ●●●● |  | Dec 21 | [Apply](https://jobsbylevel.com/jobs/field-application-engineer-ai-infrastructure-emea-at-axelera-ai-2d8cf0?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Provectus | Senior AI/ML Engineer (GenAI, AWS) | Serbia (Remote) | Builds AI ●●●● |  | Dec 21 | [Apply](https://jobsbylevel.com/jobs/senior-ai-ml-engineer-genai-aws-at-provectus-8c66d8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Salesforce | Lead AI Engineer - Agent Optimization & RL | California - San Francisco | Builds AI ●●●● | $173k-$260k | Dec 21 | [Apply](https://jobsbylevel.com/jobs/lead-ai-engineer-agent-optimization-rl-at-salesforce-36a7e8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Nokia | Staff AI/ML Engineer | US | Builds AI ●●●● |  | Dec 18 | [Apply](https://jobsbylevel.com/jobs/staff-ai-ml-engineer-at-nokia-7f4dde?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="research"></a>
 
@@ -318,9 +318,10 @@ Last updated: <!--stamp-->Dec 27, 2026 19:00 UTC<!--stamp-->. 255 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jobicy | AI Engineer at Makai Labs | Remote, USA | Builds AI ●●●● |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/ai-engineer-at-makai-labs-at-jobicy-c7d59c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Autonomous Systems Security Engineer at Anthropic | Remote, USA | Works on AI ●●●○ | $320k-$405k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/autonomous-systems-security-engineer-at-anthropic-at-jobicy-f5bd90?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Senior Hypervisor Engineer at Nebius | Remote, Europe | Builds AI ●●●● |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/senior-hypervisor-engineer-at-nebius-at-jobicy-10ea8c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| LangChain | Senior Software Engineer, Database Query Performance (SmithDB) | Remote - Europe | Works on AI ●●●○ |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-database-query-performance-smithdb-at-langchain-2520b1?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Principal Technical Lead Manager - AI Data Applications at Motional | Remote, USA | Works on AI ●●●○ | $200k-$275k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/principal-technical-lead-manager-ai-data-applications-at-motional-at-jobicy-20962e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Principal Software Engineer, Team Lead - Perception Platforms at Motional | Remote, USA | Builds AI ●●●● | $240k-$330k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/principal-software-engineer-team-lead-perception-platforms-at-motional-at-jobicy-acbf06?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Business Operations Lead at ŌURA | Remote, USA | Works on AI ●●●○ |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/business-operations-lead-at-oura-at-jobicy-009f00?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Perplexity | AI Insights Lead | San Francisco (Remote) | Works on AI ●●●○ | $250k-$350k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/ai-insights-lead-at-perplexity-a5c5b3?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Anthropic | Compute & Infrastructure Counsel, Hardware | San Francisco, CA \| New York City, NY;… (Remote) | Works on AI ●●●○ | $265k-$335k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/compute-infrastructure-counsel-hardware-at-anthropic-22ea88?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Anthropic | Commercial Counsel, EMEA | Dublin, IE (Remote) | Works on AI ●●●○ | €210k-€280k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/commercial-counsel-emea-at-anthropic-4c9ea5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
