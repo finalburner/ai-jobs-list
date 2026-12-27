@@ -1,10 +1,10 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-256-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--27-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-255-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--27-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 27, 2026 14:00 UTC<!--stamp-->. 256 roles listed, newest first in each table.
+Last updated: <!--stamp-->Dec 27, 2026 19:00 UTC<!--stamp-->. 255 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
@@ -16,7 +16,7 @@ Last updated: <!--stamp-->Dec 27, 2026 14:00 UTC<!--stamp-->. 256 roles listed, 
 - [Research](#research) (34)
 - [Data](#data) (40)
 - [Forward deployed](#forward-deployed) (30)
-- [Remote](#remote) (8)
+- [Remote](#remote) (7)
 - [Get alerts](#get-alerts)
 - [Contribute](#contribute)
 - [About the data and license](#about-the-data-and-license)
@@ -104,6 +104,7 @@ Last updated: <!--stamp-->Dec 27, 2026 14:00 UTC<!--stamp-->. 256 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | AI Engineer at Makai Labs | Remote, USA | Builds AI ●●●● |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/ai-engineer-at-makai-labs-at-jobicy-c7d59c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027… | US, WA, Seattle | Builds AI ●●●● | $129k | Dec 24 | [Apply](https://jobsbylevel.com/jobs/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us-at-amazon-cbb34c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Research Scientist I | US, WA, Seattle | Builds AI ●●●● | $126k-$170k | Dec 20 | [Apply](https://jobsbylevel.com/jobs/research-scientist-i-at-amazon-e90315?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | QinetiQ | Autonomy Mission Systems Graduate - UKI 2027 | Farnborough, England, United Kingdom | Builds AI ●●●● | £34k | Dec 16 | [Apply](https://jobsbylevel.com/jobs/autonomy-mission-systems-graduate-uki-2027-at-qinetiq-ee1e8b?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -113,7 +114,6 @@ Last updated: <!--stamp-->Dec 27, 2026 14:00 UTC<!--stamp-->. 256 roles listed, 
 | Jobicy | Entry-Level AI Data Rater - Swedish (Romania) at Welo Global | Remote, Romania | Works on AI ●●●○ |  | Dec 9 | [Apply](https://jobsbylevel.com/jobs/entry-level-ai-data-rater-swedish-romania-at-welo-global-at-jobicy-3e10e4?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Entry-Level AI Data Rater - Swedish (Poland) at Welo Global | Remote, Poland | Works on AI ●●●○ | $10/hr | Dec 8 | [Apply](https://jobsbylevel.com/jobs/entry-level-ai-data-rater-swedish-poland-at-welo-global-at-jobicy-baa7ac?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Entry-Level AI Data Rater - Swedish (Latvia) at Welo Global | Remote, Latvia | Works on AI ●●●○ | $10/hr | Dec 8 | [Apply](https://jobsbylevel.com/jobs/entry-level-ai-data-rater-swedish-latvia-at-welo-global-at-jobicy-7e4200?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Entry-Level AI Data Rater - Swedish (Sweden) at Welo Global | Remote, Sweden | Works on AI ●●●○ | $10/hr | Dec 8 | [Apply](https://jobsbylevel.com/jobs/entry-level-ai-data-rater-swedish-sweden-at-welo-global-at-jobicy-163cf2?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Atos | Junior AI Builder \| AI QUEST | Wroclaw (Remote) | Works on AI ●●●○ |  | Dec 8 | [Apply](https://jobsbylevel.com/jobs/junior-ai-builder-ai-quest-at-atos-2d6980?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Sopra Steria | (Junior) Agentic AI Engineer (m/w/d) | bundesweit, Germany (Remote) | Builds AI ●●●● |  | Dec 7 | [Apply](https://jobsbylevel.com/jobs/junior-agentic-ai-engineer-m-w-d-at-sopra-steria-352e06?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Solutions Architect, Early Career - \[2026-2027\], Beijing | CN, 13, Beijing | Works on AI ●●●○ |  | Dec 4 | [Apply](https://jobsbylevel.com/jobs/solutions-architect-early-career-2026-2027-beijing-at-amazon-a61993?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -126,10 +126,10 @@ Last updated: <!--stamp-->Dec 27, 2026 14:00 UTC<!--stamp-->. 256 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | AI Engineer, Customer Experience at Boulevard | Remote, USA | Builds AI ●●●● | $140k-$175k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/ai-engineer-customer-experience-at-boulevard-at-jobicy-64865f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Staff Applied AI Engineer at Playlab | Remote, USA | Builds AI ●●●● |  | Dec 26 | [Apply](https://jobsbylevel.com/jobs/staff-applied-ai-engineer-at-playlab-at-jobicy-1a51c5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Product Engineer - AI Stockbroking at BJAK | Remote, Australia | Works on AI ●●●○ |  | Dec 26 | [Apply](https://jobsbylevel.com/jobs/product-engineer-ai-stockbroking-at-bjak-at-jobicy-5f7255?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Senior Machine Learning Engineer, Ads - Quora | Remote, Canada, Ireland, USA | Builds AI ●●●● | $190k-$275k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/senior-machine-learning-engineer-ads-quora-at-jobicy-df6ead?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Machine Learning Platform Engineer at Reddit | Remote, USA | Builds AI ●●●● | $186k-$260k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/machine-learning-platform-engineer-at-reddit-at-jobicy-7be24e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Remote OK | Professional Services Technical Operations Engineer- Agentic AI (Remote) at CrowdStrike | US Only (Remote) | Works on AI ●●●○ | $100k-$150k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/professional-services-technical-operations-engineer-agentic-ai-remote-at-crowdstrike-at-remote-ok-a25e72?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models) | US, NY, New York | Builds AI ●●●● | $185k-$250k | Dec 24 | [Apply](https://jobsbylevel.com/jobs/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models-at-amazon-c59443?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | IN, TS, Hyderabad | Builds AI ●●●● |  | Dec 24 | [Apply](https://jobsbylevel.com/jobs/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-at-amazon-260c9d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -318,14 +318,13 @@ Last updated: <!--stamp-->Dec 27, 2026 14:00 UTC<!--stamp-->. 256 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jobicy | Senior Automation & Process Specialist (pooling) at Thumbtack | Remote, Philippines | Works on AI ●●●○ |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/senior-automation-process-specialist-pooling-at-thumbtack-at-jobicy-83c01a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Member of Technical Staff - Security Eng. at Prime Intellect | Remote, USA | Works on AI ●●●○ | $225k-$425k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/member-of-technical-staff-security-eng-at-prime-intellect-at-jobicy-50ec4e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Research Engineer - RL Infrastructure at Prime Intellect | Remote, USA | Builds AI ●●●● | $150k-$350k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/research-engineer-rl-infrastructure-at-prime-intellect-at-jobicy-678650?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | AI Engineer at Makai Labs | Remote, USA | Builds AI ●●●● |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/ai-engineer-at-makai-labs-at-jobicy-c7d59c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Autonomous Systems Security Engineer at Anthropic | Remote, USA | Works on AI ●●●○ | $320k-$405k | Dec 27 | [Apply](https://jobsbylevel.com/jobs/autonomous-systems-security-engineer-at-anthropic-at-jobicy-f5bd90?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Senior Hypervisor Engineer at Nebius | Remote, Europe | Builds AI ●●●● |  | Dec 27 | [Apply](https://jobsbylevel.com/jobs/senior-hypervisor-engineer-at-nebius-at-jobicy-10ea8c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Perplexity | AI Insights Lead | San Francisco (Remote) | Works on AI ●●●○ | $250k-$350k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/ai-insights-lead-at-perplexity-a5c5b3?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Anthropic | Compute & Infrastructure Counsel, Hardware | San Francisco, CA \| New York City, NY;… (Remote) | Works on AI ●●●○ | $265k-$335k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/compute-infrastructure-counsel-hardware-at-anthropic-22ea88?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Anthropic | Commercial Counsel, EMEA | Dublin, IE (Remote) | Works on AI ●●●○ | €210k-€280k | Dec 26 | [Apply](https://jobsbylevel.com/jobs/commercial-counsel-emea-at-anthropic-4c9ea5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Anthropic | Commercial Counsel, Japan | Tokyo, Japan (Remote) | Works on AI ●●●○ |  | Dec 26 | [Apply](https://jobsbylevel.com/jobs/commercial-counsel-japan-at-anthropic-18fef9?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Amazon | AI Benchmarking Spec. -Spanish | IN, KA, Bengaluru (Remote) | Works on AI ●●●○ |  | Dec 26 | [Apply](https://jobsbylevel.com/jobs/ai-benchmarking-spec-spanish-at-amazon-4ac5fb?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="get-alerts"></a>
 
