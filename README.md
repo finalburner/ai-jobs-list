@@ -1,22 +1,22 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-269-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2026--12--31-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-271-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2027--01--01-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Dec 31, 2026 18:00 UTC<!--stamp-->. 269 roles listed, newest first in each table.
+Last updated: <!--stamp-->Jan 1, 2027 00:00 UTC<!--stamp-->. 271 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
 ## Contents
 
-- [Internships](#internships) (66)
-- [New grad and entry level](#new-grad) (15)
+- [Internships](#internships) (64)
+- [New grad and entry level](#new-grad) (14)
 - [AI/ML engineer](#ai-ml-engineer) (60)
 - [Research](#research) (34)
 - [Data](#data) (39)
 - [Forward deployed](#forward-deployed) (30)
-- [Remote](#remote) (30)
+- [Remote](#remote) (35)
 - [Get alerts](#get-alerts)
 - [Contribute](#contribute)
 - [About the data and license](#about-the-data-and-license)
@@ -91,8 +91,6 @@ Last updated: <!--stamp-->Dec 31, 2026 18:00 UTC<!--stamp-->. 269 roles listed, 
 | Calico Labs | Intern, Machine Learning for Molecule Design (MS or PhD) | South San Francisco, CA | Builds AI ●●●● | $45-$65/hr | Dec 2 | [Apply](https://jobsbylevel.com/jobs/intern-machine-learning-for-molecule-design-ms-or-phd-at-calico-labs-d9b3bb?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Calico Labs | Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD) | South San Francisco, CA | Builds AI ●●●● | $45-$65/hr | Dec 2 | [Apply](https://jobsbylevel.com/jobs/intern-machine-learning-for-medical-imaging-and-genetics-in-human-cohorts-ms-or-phd-at-calico-labs-b4e06d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Calico Labs | Intern, Machine Learning and Genomics (MS or PhD) | South San Francisco, CA | Builds AI ●●●● | $45-$65/hr | Dec 2 | [Apply](https://jobsbylevel.com/jobs/intern-machine-learning-and-genomics-ms-or-phd-at-calico-labs-baa50e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Snorkel AI | Research Internship - RL | San Francisco, CA (Hybrid) | Builds AI ●●●● |  | Dec 2 | [Apply](https://jobsbylevel.com/jobs/research-internship-rl-at-snorkel-ai-b76606?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | Sunnyvale, CA | Works on AI ●●●○ | $135k-$190k | Dec 1 | [Apply](https://jobsbylevel.com/jobs/software-engineer-agent-harnessing-new-grad-2027-at-scout-ai-ashby-b5fa63?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="new-grad"></a>
 
@@ -114,7 +112,6 @@ Last updated: <!--stamp-->Dec 31, 2026 18:00 UTC<!--stamp-->. 269 roles listed, 
 | Sopra Steria | (Junior) Agentic AI Engineer (m/w/d) | bundesweit, Germany (Remote) | Builds AI ●●●● |  | Dec 7 | [Apply](https://jobsbylevel.com/jobs/junior-agentic-ai-engineer-m-w-d-at-sopra-steria-352e06?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Solutions Architect, Early Career - \[2026-2027\], Beijing | CN, 13, Beijing | Works on AI ●●●○ |  | Dec 4 | [Apply](https://jobsbylevel.com/jobs/solutions-architect-early-career-2026-2027-beijing-at-amazon-a61993?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Junior Mechanical Engineer, RIVR | CH, ZH, Zurich | Works on AI ●●●○ |  | Dec 3 | [Apply](https://jobsbylevel.com/jobs/junior-mechanical-engineer-rivr-at-amazon-d0fea9?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Gentrack | Graduate Data Scientist (12 month FTC) | Vodskov | Builds AI ●●●● |  | Dec 1 | [Apply](https://jobsbylevel.com/jobs/graduate-data-scientist-12-month-ftc-at-gentrack-ecaf1a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="ai-ml-engineer"></a>
 
@@ -122,16 +119,18 @@ Last updated: <!--stamp-->Dec 31, 2026 18:00 UTC<!--stamp-->. 269 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | Principal Conversation & Agentic Experience Architect at Twin Health | Remote, USA | Builds AI ●●●● | $220k-$240k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/principal-conversation-agentic-experience-architect-at-twin-health-at-jobicy-96599d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Tietoevry | Cloud Native Systems Engineer - Kubernetes & AI Workloads - Tieto Tech Consulting (m/f/d) | Ostrava, Moravian-Silesian Region, Czec… (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/cloud-native-systems-engineer-kubernetes-ai-workloads-tieto-tech-consulting-m-f-d-at-tietoevry-b2c56f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Prototyping Architect, PACE (London), PACE (Prototyping AI and Customer Engineering) | GB, London | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/prototyping-architect-pace-london-pace-prototyping-ai-and-customer-engineering-at-amazon-5961bf?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Staff Software Engineer, AI - Post-Training, Inference & Full-Stack (Model Efficiency, XT… | Remote, France | Builds AI ●●●● |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one-at-filigran-at-jobicy-66181c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Appier | AI Solutions Engineer, AI Platform for Hardware Industry | Taipei, Taiwan | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/ai-solutions-engineer-ai-platform-for-hardware-industry-at-appier-ac451c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Appier | AI Solutions Engineer, Enterprise AI Platform | Taipei, Taiwan | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/ai-solutions-engineer-enterprise-ai-platform-at-appier-36e05d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Sopra Steria | Senior Solution Architect (GCP, Data & AI) | Katowice, Poland (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/senior-solution-architect-gcp-data-ai-at-sopra-steria-6877e8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | AI Application Engineer, APJ at Arize AI | Remote, Singapore | Builds AI ●●●● |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/ai-application-engineer-apj-at-arize-ai-at-jobicy-869499?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Software Engineer- Agentic AI & Integrations at WIN Home Inspection | Remote, APAC | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/software-engineer-agentic-ai-integrations-at-win-home-inspection-at-jobicy-7733c8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Waymo | Senior Staff Software Engineer, Machine Learning, Post Training | Mountain View, California | Builds AI ●●●● | $298k-$368k | Dec 30 | [Apply](https://jobsbylevel.com/jobs/senior-staff-software-engineer-machine-learning-post-training-at-waymo-3ec21f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Senior Data Engineer, Ads AI Core Services | US, WA, Seattle | Works on AI ●●●○ | $155k-$209k | Dec 30 | [Apply](https://jobsbylevel.com/jobs/senior-data-engineer-ads-ai-core-services-at-amazon-c4c54f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Remote OK | Sr. Principal Engineer, Frontier Agentic AI (Remote) at CrowdStrike | US Only (Remote) | Builds AI ●●●● | $235k-$355k | Dec 30 | [Apply](https://jobsbylevel.com/jobs/sr-principal-engineer-frontier-agentic-ai-remote-at-crowdstrike-at-remote-ok-256938?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Senior Software Engineer (Agentic Search) - Web Rendering (Chromium) at Nebius | Remote, Europe, Israel | Works on AI ●●●○ |  | Dec 30 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-agentic-search-web-rendering-chromium-at-nebius-at-jobicy-3f69d9?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Orange | MLOps/DataOps Engineer F/H | ISSY-LES-MOULINEAUX,FRANCE | Builds AI ●●●● |  | Dec 30 | [Apply](https://jobsbylevel.com/jobs/mlops-dataops-engineer-f-h-at-orange-ffc072?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Master-Works | Senior Full-Stack Engineer (AI Solutions) | Riyadh, Riyadh Province, Saudi Arabia | Works on AI ●●●○ |  | Dec 30 | [Apply](https://jobsbylevel.com/jobs/senior-full-stack-engineer-ai-solutions-at-master-works-e3b34e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Tietoevry | AI Developer - Tieto Tech Consulting (m/f/d) | Espoo, Uusimaa, Finland (Remote) | Builds AI ●●●● |  | Dec 29 | [Apply](https://jobsbylevel.com/jobs/ai-developer-tieto-tech-consulting-m-f-d-at-tietoevry-3635bc?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -180,8 +179,6 @@ Last updated: <!--stamp-->Dec 31, 2026 18:00 UTC<!--stamp-->. 269 roles listed, 
 | Plaid | Senior Data Scientist - ML Forecasting | New York City Office (Remote) | Works on AI ●●●○ | $191k-$263k | Dec 17 | [Apply](https://jobsbylevel.com/jobs/senior-data-scientist-ml-forecasting-at-plaid-c98d01?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Mistral AI | AI Scientist, RSI | Paris (Remote) | Builds AI ●●●● |  | Dec 17 | [Apply](https://jobsbylevel.com/jobs/ai-scientist-rsi-at-mistral-ai-77394e?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Mistral AI | AI Scientist - Discovery (Domain experts) | Paris | Builds AI ●●●● |  | Dec 15 | [Apply](https://jobsbylevel.com/jobs/ai-scientist-discovery-domain-experts-at-mistral-ai-e79618?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Mistral AI | AI Scientist, Robotics | Paris | Builds AI ●●●● |  | Dec 14 | [Apply](https://jobsbylevel.com/jobs/ai-scientist-robotics-at-mistral-ai-a17199?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Hinge Health | Senior AI Scientist | Montreal (Remote) | Builds AI ●●●● | CA$110k-CA$165k | Dec 13 | [Apply](https://jobsbylevel.com/jobs/senior-ai-scientist-at-hinge-health-60195c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="research"></a>
 
@@ -313,15 +310,20 @@ Last updated: <!--stamp-->Dec 31, 2026 18:00 UTC<!--stamp-->. 269 roles listed, 
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | VP, User Experience and Design Innovation at Smartsheet | Remote, USA | Works on AI ●●●○ | $291k-$339k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/vp-user-experience-and-design-innovation-at-smartsheet-at-jobicy-19c96a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Perplexity | Regional Sales Director, Enterprise Expansion | New York City (Remote) | Works on AI ●●●○ | $400k-$450k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/regional-sales-director-enterprise-expansion-at-perplexity-f8f08c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Perplexity | Enterprise Account Manager | New York City (Remote) | Works on AI ●●●○ | $200k-$370k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/enterprise-account-manager-at-perplexity-2d9971?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Perplexity | Commercial Account Manager | New York City (Remote) | Works on AI ●●●○ | $180k-$230k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/commercial-account-manager-at-perplexity-eb1995?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Product Manager at Afresh | Remote, USA | Works on AI ●●●○ | $143k-$193k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/product-manager-at-afresh-at-jobicy-a41ffa?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Principal Conversation & Agentic Experience Architect at Twin Health | Remote, USA | Builds AI ●●●● | $220k-$240k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/principal-conversation-agentic-experience-architect-at-twin-health-at-jobicy-96599d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Zscaler | Sr. Staff Software Development Engineer - API & Cloud Platform | Santa Clara, California, USA (Remote) | Works on AI ●●●○ | $180k-$225k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/sr-staff-software-development-engineer-api-cloud-platform-at-zscaler-082754?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| CoreWeave | Revenue Operations Manager | San Francisco, CA (Remote) | Works on AI ●●●○ | $127k-$168k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/revenue-operations-manager-at-coreweave-f1b45a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | MongoDB | Senior Manager, Strategic Intelligence | Dublin, Ireland (Remote) | Builds AI ●●●● |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/senior-manager-strategic-intelligence-at-mongodb-36f49f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Juro | Implementation Consultant (Legal Engineer) | London (UK) (Remote) | Works on AI ●●●○ | £60k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/implementation-consultant-legal-engineer-at-juro-175700?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | TRM Labs | Staff Software Engineer, Data Governance (US) | US (Remote) | Works on AI ●●●○ | $230k-$240k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/staff-software-engineer-data-governance-us-at-trm-labs-60f4bd?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | TRM Labs | Senior Software Engineer, Data Governance (US) | US (Remote) | Works on AI ●●●○ | $230k-$240k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-data-governance-us-at-trm-labs-2ab34a?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Applied Scientist, Safety AI at Samsara | Remote, Canada | Builds AI ●●●● | CA$117k-CA$152k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/applied-scientist-safety-ai-at-samsara-at-jobicy-a7eb57?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Applied Product Manager, AI Agents at Samsara | Remote, USA | Works on AI ●●●○ | $100k-$169k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/applied-product-manager-ai-agents-at-samsara-at-jobicy-872116?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Tietoevry | Cloud Native Systems Engineer - Kubernetes & AI Workloads - Tieto Tech Consulting (m/f/d) | Ostrava, Moravian-Silesian Region, Czec… (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/cloud-native-systems-engineer-kubernetes-ai-workloads-tieto-tech-consulting-m-f-d-at-tietoevry-b2c56f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Delivery Consultant, AI/ML, Professional Services | IT, Milan (Remote) | Works on AI ●●●○ | €56k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/delivery-consultant-ai-ml-professional-services-at-amazon-e78623?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Staff Software Engineer, AI - Post-Training, Inference & Full-Stack (Model Efficiency, XT… | Remote, France | Builds AI ●●●● |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one-at-filigran-at-jobicy-66181c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Mistral AI | Infrastructure Solution Architect, Montreal | Montreal (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/infrastructure-solution-architect-montreal-at-mistral-ai-b19888?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Mistral AI | Infrastructure Solution Architect, Amsterdam | Amsterdam (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/infrastructure-solution-architect-amsterdam-at-mistral-ai-e199d5?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Mistral AI | Infrastructure Solution Architect, Singapore | Singapore (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/infrastructure-solution-architect-singapore-at-mistral-ai-e8a006?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
