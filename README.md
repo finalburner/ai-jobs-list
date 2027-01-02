@@ -1,10 +1,10 @@
 # AI/ML jobs and internships
 
-[![Open roles](https://img.shields.io/badge/open%20roles-256-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2027--01--01-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
+[![Open roles](https://img.shields.io/badge/open%20roles-255-2563eb)](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) [![Updated](https://img.shields.io/badge/updated-2027--01--02-555555)](#) [![Refreshed hourly](https://img.shields.io/badge/refresh-hourly-16a34a)](.github/workflows/update.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 A short, fresh list of AI and machine learning jobs, internships and new grad roles. It is rebuilt every hour from the public data of [Level](https://jobsbylevel.com/?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list), the job board that shows how much AI each job involves. Every row links to its Level page, where you can read the full posting and apply.
 
-Last updated: <!--stamp-->Jan 1, 2027 23:00 UTC<!--stamp-->. 256 roles listed, newest first in each table.
+Last updated: <!--stamp-->Jan 2, 2027 06:00 UTC<!--stamp-->. 255 roles listed, newest first in each table.
 
 **AI level** shows how central AI is to the job: Builds AI ●●●●, Works on AI ●●●○, Uses AI ●●○○, Little AI ●○○○. [How Level measures it](https://jobsbylevel.com/method?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list).
 
@@ -16,7 +16,7 @@ Last updated: <!--stamp-->Jan 1, 2027 23:00 UTC<!--stamp-->. 256 roles listed, n
 - [Research](#research) (34)
 - [Data](#data) (39)
 - [Forward deployed](#forward-deployed) (30)
-- [Remote](#remote) (25)
+- [Remote](#remote) (23)
 - [Get alerts](#get-alerts)
 - [Contribute](#contribute)
 - [About the data and license](#about-the-data-and-license)
@@ -115,10 +115,10 @@ Last updated: <!--stamp-->Jan 1, 2027 23:00 UTC<!--stamp-->. 256 roles listed, n
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Jobicy | Staff MLOps Engineer at Quilter | Remote, USA | Builds AI ●●●● |  | Jan 2 | [Apply](https://jobsbylevel.com/jobs/staff-mlops-engineer-at-quilter-at-jobicy-feacbf?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Senior ML Engineer at Quilter | Remote, USA | Builds AI ●●●● |  | Jan 2 | [Apply](https://jobsbylevel.com/jobs/senior-ml-engineer-at-quilter-at-jobicy-01ea0d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Senior AI/ML Engineer at Limbic | Remote, Canada | Builds AI ●●●● | CA$173k-CA$192k | Jan 1 | [Apply](https://jobsbylevel.com/jobs/senior-ai-ml-engineer-at-limbic-at-jobicy-692ce0?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Jobicy | Senior Machine Learning Engineer at SeatGeek | Remote, USA | Builds AI ●●●● | $145k-$209k | Jan 1 | [Apply](https://jobsbylevel.com/jobs/senior-machine-learning-engineer-at-seatgeek-at-jobicy-2914fe?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Senior Fullstack Engineer, FanX AI at SeatGeek | Remote, USA | Works on AI ●●●○ | $144k-$209k | Jan 1 | [Apply](https://jobsbylevel.com/jobs/senior-fullstack-engineer-fanx-ai-at-seatgeek-at-jobicy-f5e29f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Senior Power System Engineer - AI Grid Studies at GridUnity | Remote, USA | Works on AI ●●●○ |  | Jan 1 | [Apply](https://jobsbylevel.com/jobs/senior-power-system-engineer-ai-grid-studies-at-gridunity-at-jobicy-217e39?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Principal Engineer, AI Agents, Harnesses and Applied AI at Rush Street Interactive | Remote, Canada, USA | Builds AI ●●●● | $184k-$242k | Jan 1 | [Apply](https://jobsbylevel.com/jobs/principal-engineer-ai-agents-harnesses-and-applied-ai-at-rush-street-interactive-at-jobicy-42b63f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Remote OK | Cybersecurity AI Product Engineer, Software Enterprise Products at NVIDIA | US Only (Remote) | Builds AI ●●●● | $218k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/cybersecurity-ai-product-engineer-software-enterprise-products-at-nvidia-at-remote-ok-418a3c?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Tietoevry | Cloud Native Systems Engineer - Kubernetes & AI Workloads - Tieto Tech Consulting (m/f/d) | Ostrava, Moravian-Silesian Region, Czec… (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/cloud-native-systems-engineer-kubernetes-ai-workloads-tieto-tech-consulting-m-f-d-at-tietoevry-b2c56f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Amazon | Prototyping Architect, PACE (London), PACE (Prototyping AI and Customer Engineering) | GB, London | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/prototyping-architect-pace-london-pace-prototyping-ai-and-customer-engineering-at-amazon-5961bf?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -306,9 +306,9 @@ Last updated: <!--stamp-->Jan 1, 2027 23:00 UTC<!--stamp-->. 256 roles listed, n
 
 | Company | Role | Location | AI level | Salary | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Jobicy | Senior Machine Learning Engineer at SeatGeek | Remote, USA | Builds AI ●●●● | $145k-$209k | Jan 1 | [Apply](https://jobsbylevel.com/jobs/senior-machine-learning-engineer-at-seatgeek-at-jobicy-2914fe?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Senior Fullstack Engineer, FanX AI at SeatGeek | Remote, USA | Works on AI ●●●○ | $144k-$209k | Jan 1 | [Apply](https://jobsbylevel.com/jobs/senior-fullstack-engineer-fanx-ai-at-seatgeek-at-jobicy-f5e29f?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Jobicy | Staff Product Manager, AI Management at Kong Inc. | Remote, USA | Works on AI ●●●○ |  | Jan 1 | [Apply](https://jobsbylevel.com/jobs/staff-product-manager-ai-management-at-kong-inc-at-jobicy-1d5450?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Staff MLOps Engineer at Quilter | Remote, USA | Builds AI ●●●● |  | Jan 2 | [Apply](https://jobsbylevel.com/jobs/staff-mlops-engineer-at-quilter-at-jobicy-feacbf?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Senior ML Engineer at Quilter | Remote, USA | Builds AI ●●●● |  | Jan 2 | [Apply](https://jobsbylevel.com/jobs/senior-ml-engineer-at-quilter-at-jobicy-01ea0d?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
+| Jobicy | Senior Software Engineer, Reliability at Temporal Technologies | Remote, USA | Works on AI ●●●○ |  | Jan 2 | [Apply](https://jobsbylevel.com/jobs/senior-software-engineer-reliability-at-temporal-technologies-at-jobicy-382b00?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | ClickUp | Senior Solutions Engineer \| Commercial | US - San Diego Office (Remote) | Works on AI ●●●○ | $160k-$210k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/senior-solutions-engineer-commercial-at-clickup-a42707?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | ClickUp | Manager, AI Deployment | US - San Diego Office (Remote) | Works on AI ●●●○ | $140k-$195k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/manager-ai-deployment-at-clickup-4f5294?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Tessera Labs | SAP Integration Architect | Remote in the U.S. | Works on AI ●●●○ | $150k-$210k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/sap-integration-architect-at-tessera-labs-7edde7?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
@@ -329,8 +329,6 @@ Last updated: <!--stamp-->Jan 1, 2027 23:00 UTC<!--stamp-->. 256 roles listed, n
 | Mistral AI | Infrastructure Solution Architect, Singapore | Singapore (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/infrastructure-solution-architect-singapore-at-mistral-ai-e8a006?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Atos | Ingénieur Databricks Senior (F/H) | Bezons (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/ingenieur-databricks-senior-f-h-at-atos-82d1d7?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 | Sopra Steria | Senior Solution Architect (GCP, Data & AI) | Katowice, Poland (Remote) | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/senior-solution-architect-gcp-data-ai-at-sopra-steria-6877e8?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Amazon | Software Development Engineer II, AWS Compliance & Security Assurance, AWS Compliance & S… | US, WA, Seattle (Remote) | Works on AI ●●●○ | $144k-$194k | Dec 31 | [Apply](https://jobsbylevel.com/jobs/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance-at-amazon-cd29a9?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
-| Databricks | Manager - FDE (Forward Deployed Engineering) | Remote - India | Works on AI ●●●○ |  | Dec 31 | [Apply](https://jobsbylevel.com/jobs/manager-fde-forward-deployed-engineering-at-databricks-0ad993?utm_source=github&utm_medium=list&utm_campaign=ai-jobs-list) |
 
 <a id="get-alerts"></a>
 
